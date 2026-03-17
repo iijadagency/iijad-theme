@@ -287,18 +287,6 @@
       "required": false,
       "value": false,
       "selected": false
-    },
-    {
-      "type": "checkbox",
-      "id": "enable_whatsapp",
-      "label": "تفعيل زر واتساب",
-      "default": false
-    },
-    {
-      "type": "text",
-      "id": "whatsapp_number",
-      "label": "رقم واتساب",
-      "placeholder": "966500000000"
     }
   ],
   "components": [

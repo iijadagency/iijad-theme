@@ -130,12 +130,11 @@
 {% endif %}
 {% block scripts %}{% endblock %}
 
-{% if theme.settings.enable_whatsapp and theme.settings.whatsapp_number %}
-<a href="https://wa.me/{{ theme.settings.whatsapp_number }}"
-   class="whatsapp-float"
-   target="_blank"
-   aria-label="WhatsApp">
-   <i class="sicon-whatsapp"></i>
+{% if theme.settings.whatsapp_enable and theme.settings.whatsapp_number %}
+<a href="https://wa.me/{{ theme.settings.whatsapp_number }}" 
+class="whatsapp-float" 
+target="_blank">
+<i class="sicon-whatsapp"></i>
 </a>
 {% endif %}
 </body>
